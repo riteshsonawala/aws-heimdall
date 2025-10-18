@@ -1,0 +1,5 @@
+"""Middleware components."""
+
+from app.middleware.auth import api_key_auth
+
+__all__ = ["api_key_auth"]
